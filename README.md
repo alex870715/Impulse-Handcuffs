@@ -1,7 +1,7 @@
 # 綁手手神器
 
 **購物頁標價旁一鍵看懂：十年試算＋嘴砲模式** —— 提醒自己手別滑太勤的小工具。  
-英文代號：**Impulse Handcuffs**（幽默版「衝動手銬」）。
+英文代號：**Impulse Handcuffs**。
 
 ![Manifest V3](https://img.shields.io/badge/Manifest-V3-4285F4?style=flat&logo=googlechrome&logoColor=white)
 ![React](https://img.shields.io/badge/React-18-61DAFB?style=flat&logo=react&logoColor=black)
@@ -60,7 +60,7 @@ Amazon（多區）、Shopee（多區）、pchome、樂天、momo 購物等 —�
 本專案在本機的資料夾名稱建議為 **`impulse-handcuffs`**（與英文品牌 **Impulse Handcuffs** 一致）。
 
 ```bash
-git clone https://github.com/<你的帳號>/<你的儲存庫>.git
+git clone https://github.com/alex870715/Impulse-Handcuffs.git
 cd impulse-handcuffs   # 若你 clone 到別名，請改成實際資料夾名稱
 npm install
 npm run build
