@@ -57,9 +57,11 @@ Amazon（多區）、Shopee（多區）、pchome、樂天、momo 購物等 —�
 
 ### 安裝與建置
 
+本專案在本機的資料夾名稱建議為 **`impulse-handcuffs`**（與英文品牌 **Impulse Handcuffs** 一致）。
+
 ```bash
 git clone https://github.com/<你的帳號>/<你的儲存庫>.git
-cd <你的儲存庫>
+cd impulse-handcuffs   # 若你 clone 到別名，請改成實際資料夾名稱
 npm install
 npm run build
 ```
